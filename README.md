@@ -5,16 +5,6 @@ About This Project
 
 Wootique’s Solid Wood Sofa Sets combine comfort, elegance, and craftsmanship. Each sofa set is designed to be stylish, durable, and a centerpiece for living rooms or offices. Handcrafted from premium solid wood, they bring timeless beauty to your seating arrangements.
 
-Keywords Covered
-
-Solid Wood Sofa Set
-
-Solid Wood Chair
-
-Solid Wood Bench
-
-Solid Wood Stool
-
 Features
 
 Comfortable and stylish seating solutions
